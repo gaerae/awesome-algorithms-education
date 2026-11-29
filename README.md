@@ -24,6 +24,7 @@ If you want to contribute, please read the [contribution guidelines](CONTRIBUTIN
 - [Algorithms](https://www.khanacademy.org/computing/computer-science/algorithms) - Khan Academy / Free unit co-written with Thomas Cormen; articles and JavaScript challenges on sorting, recursion and graphs.
 - [DSA Tutorial](https://www.geeksforgeeks.org/dsa/dsa-tutorial-learn-data-structures-and-algorithms/) - Geeks for Geeks / Free roadmap of articles and practice problems from arrays and sorting to graphs, DP and segment trees.
 - [Algorithm course for smart programming](https://www.inflearn.com/course/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EA%B0%95%EC%A2%8C) - Korean / Inflearn / Free 55-lecture course by Prof. Oheum Kwon on recursion, sorting, trees, hashing, graphs and DP.
+- [Data Structures and Algorithms](https://www.systemtutor.com/courses/data-structures-and-algorithms/docs) - SystemTutor / Free introductory course with coding exercises and quizzes on algorithm patterns, sorting and searching. Free enrollment unlocks the full course.
 
 #### Intermediate
 - [Algorithms and Data Structures](https://www.classcentral.com/subject/algorithms-and-data-structures) - Class Central / Searchable catalog of hundreds of free and paid online courses on the subject, with reviews.

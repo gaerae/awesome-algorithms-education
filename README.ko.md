@@ -30,6 +30,7 @@
 - [Algorithms](https://www.khanacademy.org/computing/computer-science/algorithms) - Khan Academy / Thomas Cormen이 공동 집필한 무료 단원으로, 정렬·재귀·그래프를 글과 JavaScript 과제로 익힌다.
 - [DSA Tutorial](https://www.geeksforgeeks.org/dsa/dsa-tutorial-learn-data-structures-and-algorithms/) - Geeks for Geeks / 배열·정렬부터 그래프·DP·세그먼트 트리까지 이어지는 무료 글과 연습 문제 로드맵.
 - [영리한 프로그래밍을 위한 알고리즘 강좌](https://www.inflearn.com/course/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EA%B0%95%EC%A2%8C) - 한국어 / Inflearn / 부경대 권오흠 교수의 무료 55강 강의로 순환, 정렬, 트리, 해싱, 그래프, 동적 계획법을 다룬다.
+- [Data Structures and Algorithms](https://www.systemtutor.com/courses/data-structures-and-algorithms/docs) - 영어 / SystemTutor / 알고리즘 패턴, 정렬, 탐색을 코딩 문제와 퀴즈로 익히는 무료 입문 강좌. 무료로 수강 신청하면 전체 과정을 이용할 수 있다.
 
 #### Intermediate
 > 중급 강좌
