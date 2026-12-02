@@ -96,6 +96,7 @@ If you want to contribute, please read the [contribution guidelines](CONTRIBUTIN
 - [Algovis](https://github.com/enjalot/algovis) - Curated list by enjalot of algorithm-visualization projects and tools such as Tailspin, Vamonos and Tangle.
 - [Vamonos](http://rosulek.github.io/vamonos) - JavaScript Programming Language / Oregon State library for browser visualizations of array and graph algorithms with breakpoints and step-back.
 - [The Sound of Sorting](https://panthema.net/2013/sound-of-sorting/) - C ++ Programming Language / Timo Bingmann's demo that draws and plays a tone for each comparison across dozens of sorting algorithms.
+- [Word Ladder BFS Solver](https://getwordladder.com/word-ladder-solver) - Interactive breadth-first search (BFS) wavefront and shortest-path explorer across a 52,068-word English graph (3–7 letters), with MIT-licensed open-source solver (`soler-yang/word-ladder-bfs-solver`).
 
 ## Interviews
 - [Interview Cake](https://www.interviewcake.com) - Practice programming interview questions with worked solutions.
