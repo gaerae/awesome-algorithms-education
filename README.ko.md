@@ -103,6 +103,7 @@
 - [Data Structure Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html) - University of San Francisco의 David Galles가 만든 인터랙티브 애니메이션.
 - [Sorting Algorithms Animations](https://www.toptal.com/developers/sorting-algorithms) - Toptal이 제공하는 정렬 알고리즘 나란히 비교 애니메이션.
 - [Path Finding](https://qiao.github.io/PathFinding.js/visual/) - A*, Dijkstra, BFS, Jump Point Search 등 경로 탐색 알고리즘의 인터랙티브 격자 데모.
+- [Word Ladder BFS Solver](https://github.com/soler-yang/word-ladder-bfs-solver) - 52,068개 영어 단어 그래프에서 최단 경로를 탐색하는 의존성 없는 BFS 솔버 및 웨이브프론트 추적기.
 - [Introduction to the A* Algorithm](https://www.redblobgames.com/pathfinding/a-star/introduction.html) - Red Blob Games / Amit Patel의 인터랙티브 튜토리얼로 너비 우선 탐색, 다익스트라, 탐욕적 최선 우선 탐색에서 A*까지 단계별로 설명한다.
 - [Python Tutor](https://pythontutor.com) - Python, JavaScript, C, C++, Java 코드의 실행 과정을 단계별로 시각화.
 - [Algorithm Wiki from Will Thimbleby](https://thimbleby.net/algorithms/) - 실제 JavaScript 구현을 실행해 시각화하는 인터랙티브 위키.
