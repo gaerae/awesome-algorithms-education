@@ -89,6 +89,7 @@ If you want to contribute, please read the [contribution guidelines](CONTRIBUTIN
 - [Data Structure Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html) - Interactive animations by David Galles, University of San Francisco.
 - [Sorting Algorithms Animations](https://www.toptal.com/developers/sorting-algorithms) - Side-by-side animations comparing sorting algorithms, hosted by Toptal.
 - [Path Finding](https://qiao.github.io/PathFinding.js/visual/) - Interactive grid demo of A*, Dijkstra, BFS, Jump Point Search and other pathfinding algorithms.
+- [Word Ladder BFS Solver](https://github.com/soler-yang/word-ladder-bfs-solver) - Zero-dependency BFS shortest-path solver and wavefront tracer on a 52,068-word English word graph.
 - [Introduction to the A* Algorithm](https://www.redblobgames.com/pathfinding/a-star/introduction.html) - Red Blob Games / Interactive tutorial by Amit Patel that builds A* up from breadth-first search, Dijkstra and greedy best-first.
 - [Python Tutor](https://pythontutor.com) - Step-by-step visual execution of Python, JavaScript, C, C++ and Java code.
 - [Algorithm Wiki by Will Thimbleby](https://thimbleby.net/algorithms/) - Interactive wiki whose visualisations run from real JavaScript implementations.
