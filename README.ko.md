@@ -121,6 +121,7 @@
 - [Tech Interview Handbook](https://www.techinterviewhandbook.org) - Blind 75, Grind 75 문제 목록을 포함한 무료 면접 준비 자료 모음.
 - [Coding Interview University](https://github.com/jwasham/coding-interview-university) - 소프트웨어 엔지니어가 되기 위한 수개월짜리 컴퓨터 과학 학습 계획.
 - [Interactive Python coding interview challenges](https://github.com/donnemartin/interactive-coding-challenges) - Jupyter 노트북으로 제공되는 120개 이상의 알고리즘·자료구조 문제. 풀이와 Anki 플래시카드 포함.
+- [AlgoSimplified](https://algosimplified.dev/) - Blind 75, DSA 패턴, 시스템 디자인을 위한 무료 면접 준비 시트와 패턴 가이드.
 
 ## Videos
 > 비디오
